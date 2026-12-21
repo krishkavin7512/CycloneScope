@@ -1,0 +1,15 @@
+indicator,value,as_of,source_id,note
+enso_status,El Niño Advisory,2026-10-08,S21,
+nino34_monthly_anom_C,+2.1,2026-10-08 (Sep value),S21,
+nino3_monthly_anom_C,+3.0,2026-10-08,S21,
+nino12_monthly_anom_C,+3.9,2026-10-08,S21,
+p_strong_to_very_strong_through_JFM2027,>0.83,2026-10-08,S21,
+p_historic_RONI_ge_2.5_SON,0.54,2026-10-08,S21,
+p_historic_RONI_ge_2.5_OND,0.83,2026-10-08,S21,
+p_historic_RONI_ge_2.5_NDJ,0.70,2026-10-08,S21,
+primary_enso_index,RONI (relative Niño-3.4),2026,S21,use RONI not ONI
+next_cpc_update,2026-11-12,,S21,
+imd_ond_south_peninsula_outlook,normal (88-112% LPA),2026-09-30,S22,
+imd_ond_south_peninsula_lpa_mm,334.1,1971-2020 base,S22,
+ne_monsoon_onset,2026-10-15,,S22,
+arnab_basin_rank,first cyclonic storm over Bay of Bengal in 2026,2026-10-26,S11,

@@ -1,0 +1,52 @@
+state,district,date,hazard,level,source_id
+Andhra Pradesh,Bapatla,2026-10-27/28,cyclone impact zone (SDMA relief fund),relief_fund_district,S9;S14
+Andhra Pradesh,Krishna,2026-10-27/28,cyclone impact zone (SDMA relief fund),relief_fund_district,S9;S14
+Andhra Pradesh,Konaseema,2026-10-27/28,cyclone impact zone (SDMA relief fund),relief_fund_district,S9;S14
+Andhra Pradesh,East Godavari,2026-10-27/28,cyclone impact zone (SDMA relief fund),relief_fund_district,S9;S14
+Andhra Pradesh,West Godavari,2026-10-27/28,cyclone impact zone (SDMA relief fund),relief_fund_district,S9;S14
+Andhra Pradesh,Kakinada,2026-10-27/28,landfall district; highest surge,relief_fund_district,S9;S14;S15
+Andhra Pradesh,Anakapalli,2026-10-27/28,cyclone impact zone (SDMA relief fund),relief_fund_district,S9;S14
+Andhra Pradesh,Srikakulam,2026-10-27,heavy rain + gusty winds observed,observed,S10
+Puducherry,Yanam,2026-10-28,landfall; storm surge,red,S1;S2
+Odisha,Ganjam,2026-10-28/29,school closure (red-warning district),red,S16;S14
+Odisha,Gajapati,2026-10-28/29,school closure (red-warning district),red,S16;S14
+Odisha,Rayagada,2026-10-28/29,school closure (red-warning district),red,S16;S14
+Odisha,Malkangiri,2026-10-28/29,school closure (red-warning district),red,S16;S14
+Odisha,Koraput,2026-10-28/29,school closure (red-warning district),red,S16;S14
+Odisha,Nabarangpur,2026-10-28/29,school closure; heavy-very heavy rain,red,S16;S12
+Odisha,Kalahandi,2026-10-28,heavy to very heavy rain; gust 60 kmph,orange,S12
+Odisha,Kandhamal,2026-10-28,heavy to very heavy rain; gust 60 kmph,orange,S12
+Odisha,Nuapada,2026-10-28,heavy to very heavy rain; gust 60 kmph,orange,S12
+Odisha,Balangir,2026-10-28,heavy to very heavy rain; gust 60 kmph,orange,S12
+Odisha,Bargarh,2026-10-28,heavy to very heavy rain; gust 60 kmph,orange,S12
+Odisha,Puri,2026-10-28,heavy to very heavy rain; gust 60 kmph,orange,S12
+Odisha,Khordha,2026-10-28,heavy to very heavy rain; gust 60 kmph,orange,S12
+Odisha,Nayagarh,2026-10-28,heavy to very heavy rain; gust 60 kmph,orange,S12
+Odisha,Sundargarh,2026-10-29,heavy to very heavy rain,orange,S12;S13
+Odisha,Balasore,2026-10-29/30,heavy rain,yellow,S12;S13
+Odisha,Jharsuguda,2026-10-29/30,heavy rain,yellow,S12;S13
+Odisha,Sambalpur,2026-10-29/30,heavy rain,yellow,S12;S13
+Odisha,Kendujhar,2026-10-29/30,heavy rain,yellow,S12;S13
+Odisha,Mayurbhanj,2026-10-29/30,heavy rain,yellow,S12;S13
+Odisha,Deogarh,2026-10-29/30,heavy rain,yellow,S12
+Jharkhand,Chatra,2026-10-29,heavy rain,alert,S14
+Jharkhand,Koderma,2026-10-29,heavy rain,alert,S14
+Jharkhand,Hazaribag,2026-10-29,heavy rain,alert,S14
+Jharkhand,Ramgarh,2026-10-29,heavy rain,alert,S14
+Jharkhand,Ranchi,2026-10-29,heavy rain,alert,S14
+Jharkhand,Khunti,2026-10-29,heavy rain,alert,S14
+Jharkhand,Saraikela-Kharsawan,2026-10-29,heavy rain,alert,S14
+Jharkhand,East Singhbhum,2026-10-29,heavy rain,alert,S14
+West Bengal,South 24 Parganas,2026-10-28/29,heavy rain,alert,S14
+West Bengal,Purba Medinipur,2026-10-28/29,heavy rain,alert,S14
+West Bengal,Paschim Medinipur,2026-10-28/29,heavy rain,alert,S14
+West Bengal,Jhargram,2026-10-28/29,heavy rain,alert,S14
+West Bengal,Purulia,2026-10-28/29,heavy rain,alert,S14
+West Bengal,Bankura,2026-10-28/29,heavy rain,alert,S14
+West Bengal,Paschim Bardhaman,2026-10-28/29,heavy rain,alert,S14
+West Bengal,Darjeeling,2026-10-29/30,heavy rain,alert,S16
+West Bengal,Kalimpong,2026-10-29/30,heavy rain,alert,S16
+West Bengal,Alipurduar,2026-10-29/30,heavy rain,alert,S16
+West Bengal,Jalpaiguri,2026-10-29/30,heavy rain,alert,S16
+Chhattisgarh,(state-level),2026-10-28/29,isolated extremely heavy rain,state,S4
+Uttar Pradesh,East UP (state-level),2026-10-29,isolated extremely heavy rain,state,S4

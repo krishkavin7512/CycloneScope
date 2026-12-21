@@ -1,0 +1,15 @@
+metric,value,unit,state,as_of,status,source_id,note
+evacuation_orders,~100000,people,AP+Odisha,2026-10-27,reported,S15,AFP: ~50k AP + ~48k Odisha
+evacuated_to_camps,~89000,people,Andhra Pradesh,2026-10-27,reported,S9,101 relief camps
+pregnant_women_moved_to_hospitals,4700+,people,Andhra Pradesh,2026-10-27,reported,S15,via Indian Express
+cyclone_shelters_identified,2199,count,Andhra Pradesh,2026-10-27,reported,S3,
+cyclone_shelters_opened,1735,count,Odisha,2026-10-27,reported,S15,
+hope_island_evacuated,130,people,Andhra Pradesh (Kakinada),2026-10-27,reported,S9,all residents
+relief_funds_released,27,INR crore,Andhra Pradesh,2026-10-26,reported,S9,20 districts; Rs 2 cr each to 7 coastal districts
+electric_poles_stocked,25000,count,Andhra Pradesh,2026-10-27,reported,S9,preparedness
+trains_cancelled,53+,count,national,2026-10-27/28,reported,S9,other outlets report >100; counts conflict
+ships_moved_from_kakinada,11,count,Andhra Pradesh,2026-10-27,reported,S17,cargo ops suspended at both Kakinada ports
+deaths,0,people,Andhra Pradesh,2026-10-28 early,provisional,S2,"none reported at landfall; update when final"
+trees_uprooted,several places,qualitative,Andhra Pradesh,2026-10-28,provisional,S2,
+power_supply_disrupted,yes,qualitative,Andhra Pradesh,2026-10-28,provisional,S2,
+crop_damage,TBD,hectares,AP+Odisha,,pending,,fill from SDMA final report

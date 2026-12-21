@@ -1,0 +1,12 @@
+time_ist,stage,intensity_imd,position_text,motion,max_wind_kmph,gust_kmph,storm_surge_m,source_id,confidence
+2026-10-23/25,genesis,Depression→Deep Depression,"East-central & adjoining SE Bay of Bengal",slow (5 kmph reported),,,,S12;S27,low (sources disagree on exact date)
+2026-10-26 05:30,observed,Cyclonic Storm,"~650 km ESE Visakhapatnam; ~730 km ESE Kakinada; ~590 km NW Sri Vijaya Puram",WNW 15 kmph,,,,S7;S11,high
+2026-10-26 (night),observed,Severe Cyclonic Storm,"East-central/west-central Bay of Bengal",WNW,,,,S9,high
+2026-10-26 (late night),observed,Very Severe Cyclonic Storm,"West-central Bay of Bengal",WNW,,,,S10,medium
+2026-10-27 03:30,observed,Very Severe Cyclonic Storm,"~300 km from Visakhapatnam; ~360 km from Kakinada; ~530 km from Bapatla",25 kmph,,,,S9,high
+2026-10-27 05:30,observed,Very Severe Cyclonic Storm,"~260 km SE of Visakhapatnam",22 kmph,,,,S14,high
+2026-10-27 (forecast),forecast,Very Severe Cyclonic Storm,"Cross AP–Yanam coast between Bapatla and Visakhapatnam near Yanam",WNW then NW,115-125,140,1.0-1.5,S1;S7,superseded
+2026-10-28 02:00-04:00,landfall,Very Severe Cyclonic Storm,"Near Yanam, close to Kakinada (AP–Yanam coast)",NW (faster than forecast),125-135,150,1.5-2.5,S2;S3;S4,high
+2026-10-28 evening (forecast),forecast,Cyclonic Storm,"Inland north coastal AP / south Odisha",N-NNW,,,,S6,forecast
+2026-10-29 morning (forecast),forecast,Deep Depression,"Inland; moving north towards Chhattisgarh / east MP",N,,,,S6;S8,forecast
+2026-10-30+ (forecast),forecast,Depression → Well Marked Low,"North / central India",N,,,,S6,forecast
