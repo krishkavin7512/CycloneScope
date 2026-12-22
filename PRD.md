@@ -1,6 +1,6 @@
 # PRD — CycloneScope India (Free Version)
 
-**Owner:** Manya · **Version:** 0.1 · **Date:** 29 Oct 2026 · **Status:** Draft
+**Owner:** Kavin Krish · **Version:** 0.1 · **Date:** 29 Oct 2026 · **Status:** Draft
 
 ## 1. Problem
 When a Bay of Bengal cyclone lands (e.g. **Arnab, 28 Oct 2026, near Yanam**), IMD tells *where* it crosses and *which districts* are warned. What is missing for students, researchers and NGOs is one place that shows, per district: **how bad the rain/wind/flood will be (probability), who is exposed, what actually changed on the ground (satellite), and how good the forecast was afterwards.**
