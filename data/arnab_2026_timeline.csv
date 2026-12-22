@@ -7,6 +7,7 @@ time_ist,stage,intensity_imd,position_text,motion,max_wind_kmph,gust_kmph,storm_
 2026-10-27 05:30,observed,Very Severe Cyclonic Storm,"~260 km SE of Visakhapatnam",22 kmph,,,,S14,high
 2026-10-27 (forecast),forecast,Very Severe Cyclonic Storm,"Cross AP–Yanam coast between Bapatla and Visakhapatnam near Yanam",WNW then NW,115-125,140,1.0-1.5,S1;S7,superseded
 2026-10-28 02:00-04:00,landfall,Very Severe Cyclonic Storm,"Near Yanam, close to Kakinada (AP–Yanam coast)",NW (faster than forecast),125-135,150,1.5-2.5,S2;S3;S4,high
+2026-10-28 02:00-04:00,landfall position (IMD),Very Severe Cyclonic Storm,"16.45N 81.90E; ~20 km ENE of Narsapur, ~40 km SW of Yanam",NW,135,150,,S28,high
 2026-10-28 evening (forecast),forecast,Cyclonic Storm,"Inland north coastal AP / south Odisha",N-NNW,,,,S6,forecast
 2026-10-29 morning (forecast),forecast,Deep Depression,"Inland; moving north towards Chhattisgarh / east MP",N,,,,S6;S8,forecast
 2026-10-30+ (forecast),forecast,Depression → Well Marked Low,"North / central India",N,,,,S6,forecast

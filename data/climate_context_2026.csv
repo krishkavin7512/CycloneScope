@@ -13,3 +13,7 @@ imd_ond_south_peninsula_outlook,normal (88-112% LPA),2026-09-30,S22,
 imd_ond_south_peninsula_lpa_mm,334.1,1971-2020 base,S22,
 ne_monsoon_onset,2026-10-15,,S22,
 arnab_basin_rank,first cyclonic storm over Bay of Bengal in 2026,2026-10-26,S11,
+nino34_monthly_anom_C,+2.3,2026-12-10 (Nov value),S33,
+p_strong_to_very_strong_through_JFM2027,>0.81,2026-12-10,S33,
+p_historic_RONI_ge_2.5_NDJ,0.25,2026-12-10,S33,down from the 8 Oct outlook's 0.70
+roni_SON_2026_C,+2.15,2026-12,S34,latest season in the CPC table

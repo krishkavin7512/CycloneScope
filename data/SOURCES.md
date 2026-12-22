@@ -1,4 +1,4 @@
-# Data sources (collected 29 Oct 2026)
+# Data sources (collected 29 Oct 2026, updated 22 Dec 2026)
 
 `source_id` in every CSV maps here. Tier: **A** = official agency, **B** = wire/major outlet quoting IMD/SDMA, **C** = secondary.
 
@@ -29,6 +29,13 @@
 | S24 | C | Drishti IAS — Sept 2026 deep depression was **not** named Arnab — https://www.drishtiias.com/state-pcs-current-affairs/cyclone-arnab-over-bay-of-bengal |
 | S25 | A | IMD API page (IP whitelisting required) — https://mausam.imd.gov.in/responsive/apis.php |
 | S27 | C | CSR Journal — genesis timeline (conflicts with S12) — https://thecsrjournal.in/cyclone-arnab-expected-to-strengthen-into-very-severe-cyclonic-storm-landfall-forecasted-near-andhra-pradesh-coast-on-october-28-imd-warns-of-heavy-rainfall-and-wind-activity-in-odisha-and-andhra-prad |
+| S28 | B | The Pioneer, 28 Oct 2026: IMD landfall position, 3 deaths confirmed by NDRF, 70,900 ha of crops: https://dailypioneer.com/india/cyclone-arnab-weakens-over-land-three-dead-in-andhra-crops-hit-on-70900-hectares |
+| S29 | B | The Pioneer, 29 Oct 2026: 7 deaths, ₹4,600 crore, 2.24 lakh ha, crop damage by district: https://dailypioneer.com/india/cyclone-arnab-leaves-7-dead-causes-rs-4600-crore-loss-in-andhra-pradesh-345-lakh-farmers-affected |
+| S30 | B | Ommcom News, 5 Nov 2026: Odisha asks for ₹2,526 crore, Ganjam worst hit: https://ommcomnews.com/odisha-news/odisha-seeks-rs-12526-cr-central-aid-for-cyclone-arnab-flood-damage/ |
+| S31 | B | The Morning Voice, 11 Nov 2026: 3,27,843 ha of field crops and 23,211 ha of horticulture: https://tmv.in/article/two-cyclones-damage-over-46-lakh-hectares-of-crops-in-andhra-pradesh |
+| S32 | B | Outlook India, 10 Nov 2025: Montha loss revised to ₹6,384 crore: https://www.outlookindia.com/national/andhra-pradesh-revises-cyclone-montha-loss-to-6384-crore-seeks-900-crore-relief |
+| S33 | A | NOAA CPC, ENSO Diagnostic Discussion, 10 Dec 2026: https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml |
+| S34 | A | NOAA CPC, RONI table: https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt |
 
 ## Rules for these files
 - Tier B/C rows are **provisional**. Replace with IMD RSMC best-track (published weeks after the storm) and SDMA final damage reports.

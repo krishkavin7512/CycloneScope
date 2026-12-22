@@ -1,0 +1,30 @@
+metric,value,unit,state,as_of,status,source_id,note
+evacuation_orders,~100000,people,AP+Odisha,2026-10-27,reported,S15,AFP: ~50k AP + ~48k Odisha
+evacuated_to_camps,~89000,people,Andhra Pradesh,2026-10-27,reported,S9,101 relief camps
+pregnant_women_moved_to_hospitals,4700+,people,Andhra Pradesh,2026-10-27,reported,S15,via Indian Express
+cyclone_shelters_identified,2199,count,Andhra Pradesh,2026-10-27,reported,S3,
+cyclone_shelters_opened,1735,count,Odisha,2026-10-27,reported,S15,
+hope_island_evacuated,130,people,Andhra Pradesh (Kakinada),2026-10-27,reported,S9,all residents
+relief_funds_released,27,INR crore,Andhra Pradesh,2026-10-26,reported,S9,20 districts; Rs 2 cr each to 7 coastal districts
+electric_poles_stocked,25000,count,Andhra Pradesh,2026-10-27,reported,S9,preparedness
+trains_cancelled,53+,count,national,2026-10-27/28,reported,S9,other outlets report >100; counts conflict
+ships_moved_from_kakinada,11,count,Andhra Pradesh,2026-10-27,reported,S17,cargo ops suspended at both Kakinada ports
+deaths,0,people,Andhra Pradesh,2026-10-28 early,superseded,S2,landfall-morning report; see later rows
+trees_uprooted,several places,qualitative,Andhra Pradesh,2026-10-28,provisional,S2,
+power_supply_disrupted,yes,qualitative,Andhra Pradesh,2026-10-28,provisional,S2,
+crop_damage,351055,hectares,Andhra Pradesh,2026-11-10,provisional,S31,327843 ha field crops + 23211 ha horticulture; Odisha area not found
+deaths,3,people,Andhra Pradesh,2026-10-28,confirmed by NDRF,S28,CM's letter the same day said none
+deaths,7,people,Andhra Pradesh,2026-10-29,provisional,S29,no consolidated state toll found
+crop_damage_first_report,70900,hectares,Andhra Pradesh,2026-10-28,superseded,S28,mainly paddy
+crop_damage_second_report,224000,hectares,Andhra Pradesh,2026-10-29,superseded,S29,"field crops + horticulture, 14 districts"
+farmers_affected_field_crops,523136,people,Andhra Pradesh,2026-11-10,provisional,S31,15 districts
+crop_loss_value,2392.84,INR crore,Andhra Pradesh,2026-11-10,provisional,S31,field crops only
+total_loss_estimate,4600,INR crore,Andhra Pradesh,2026-10-29,preliminary,S29,CM said it could rise
+roads_damaged,126,km,Andhra Pradesh,2026-10-29,provisional,S29,
+electric_poles_damaged,15000+,count,Andhra Pradesh,2026-10-29,provisional,S29,
+crop_area_damaged_west_godavari,76176,hectares,Andhra Pradesh,2026-10-29,provisional,S29,field crops; ~82% of paddy area inundated
+crop_area_damaged_konaseema,44232,hectares,Andhra Pradesh,2026-10-29,provisional,S29,field crops; ~75% of paddy area inundated
+crop_area_damaged_kakinada,42222,hectares,Andhra Pradesh,2026-10-29,provisional,S29,field crops; ~48% of paddy area inundated
+crop_area_damaged_east_godavari,29866,hectares,Andhra Pradesh,2026-10-29,provisional,S29,field crops
+crop_area_damaged_krishna,22339,hectares,Andhra Pradesh,2026-10-29,provisional,S29,field crops
+damage_compensation_sought,2526,INR crore,Odisha,2026-11-05,provisional,S30,cyclone and the floods after it; Ganjam worst hit
