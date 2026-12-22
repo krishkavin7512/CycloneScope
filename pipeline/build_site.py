@@ -1,9 +1,10 @@
 """Turn the raw downloads and the seed CSVs into the small JSON files the website reads.
 
-    python -m pipeline.build_site
+    python -m pipeline.build_site --fetch   # download what's missing from data/raw/ (about 70 MB), then build
+    python -m pipeline.build_site           # build from what's there
 
-Needs data/raw/ (run scripts/collect_data.py first): the IBTrACS North Indian and last-three-years
-CSVs, geoBoundaries ADM2, Natural Earth land, WorldPop 2020 (1 km) and the CPC RONI table.
+It reads the IBTrACS North Indian and last-three-years CSVs, geoBoundaries ADM2, Natural Earth land,
+WorldPop 2020 (1 km) and the CPC RONI table.
 Extra packages: shapely, tifffile, imagecodecs.
 """
 from __future__ import annotations
@@ -13,6 +14,7 @@ import json
 import math
 import shutil
 import sys
+import urllib.request
 from collections import defaultdict
 from datetime import datetime, timedelta
 
@@ -23,6 +25,29 @@ from shapely.ops import unary_union
 from shapely import contains_xy
 
 from .config import DATA, RAW, ROOT
+
+IBTRACS = "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/"
+SOURCES = {
+    "ibtracs_ni.csv": IBTRACS + "ibtracs.NI.list.v04r01.csv",
+    "ibtracs_last3years.csv": IBTRACS + "ibtracs.last3years.list.v04r01.csv",
+    "RONI.ascii.txt": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+    "ind_ppp_2020_1km_Aggregated.tif": "https://data.worldpop.org/GIS/Population/Global_2000_2020_1km/2020/IND/ind_ppp_2020_1km_Aggregated.tif",
+    "geoBoundaries-IND-ADM2_simplified.geojson": "https://github.com/wmgeolab/geoBoundaries/raw/main/releaseData/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson",
+    "ne_50m_land.geojson": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson",
+}
+
+
+def fetch() -> None:
+    """Download any missing raw file. A half-finished download never takes the real name."""
+    RAW.mkdir(parents=True, exist_ok=True)
+    for name, url in SOURCES.items():
+        if (RAW / name).exists():
+            continue
+        print("  downloading", name)
+        part = RAW / (name + ".part")
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "CycloneScope"}), timeout=60) as r, open(part, "wb") as f:
+            shutil.copyfileobj(r, f)
+        part.replace(RAW / name)
 from .geo import destination, haversine_km
 
 OUT = ROOT / "web" / "data"
@@ -110,6 +135,8 @@ def coast():
 
 
 def main():
+    if "--fetch" in sys.argv:
+        fetch()
     OUT.mkdir(parents=True, exist_ok=True)
     coast()
     if "--coast" in sys.argv:
